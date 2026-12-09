@@ -16,6 +16,14 @@
 > 메모리 회사도 자기 공장(FAB)에서 마스크를 써서 만든다. 즉 **마스크는 모든 칩의 출발점**.
 
 ## 📚 커리큘럼
+### 0단계: 기초 & 산업 구조 (먼저 보기)
+| 폴더 | 노트 |
+|---|---|
+| 🧱 [`basics`](basics) | [01 반도체란?](basics/01-what-is-semiconductor.md) · [02 반도체 종류](basics/02-chip-types.md) · [03 **8대 공정 상세**](basics/03-8-processes-detail.md) |
+| 🌐 [`industry`](industry) | [01 **팹리스·파운드리·IDM·OSAT…**](industry/01-players.md) · [02 나라별 지도](industry/02-global-map.md) · [03 지표·사이클](industry/03-metrics-cycle.md) |
+| 📖 | [용어 사전](glossary.md) · [🎤 면접 대비 Q&A](interview-qa.md) |
+
+### 1~3단계: 세 갈래 심화
 | 단계 | 메모리 | 마스크 | 파운드리 |
 |---|---|---|---|
 | 1. 개념 | [01 메모리 기초](memory/01-memory-basics.md) | [01 포토마스크 기초](mask/01-photomask-basics.md) | [01 파운드리 기초](foundry/01-foundry-basics.md) |
