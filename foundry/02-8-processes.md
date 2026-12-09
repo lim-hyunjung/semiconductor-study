@@ -1,5 +1,7 @@
 # 02. 반도체 8대 공정
 
+> 📌 공정별 원리·장비·이슈까지 자세한 버전 → [basics/03-8-processes-detail.md](../basics/03-8-processes-detail.md)
+
 > 비유: **판화 + 건축.** 판(마스크)으로 모양을 찍고, 깎고, 쌓는 걸 수백 번 반복해 초미세 빌딩을 짓는다.
 
 ```mermaid
